@@ -8,6 +8,7 @@ export class SearchService {
         this.SEARCH_DEBOUNCE_MS = 200;
         this.filters = {
             categories: ['todo', 'worry', 'idea'],
+            tags: [],
             dateFrom: null,
             dateTo: null,
             timeSlots: ['morning', 'afternoon', 'evening', 'night'],
@@ -176,6 +177,7 @@ export class SearchService {
         this.searchQuery = '';
         this.filters = {
             categories: ['todo', 'worry', 'idea'],
+            tags: [],
             dateFrom: null,
             dateTo: null,
             timeSlots: ['morning', 'afternoon', 'evening', 'night'],
